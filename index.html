@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Garcia Beautiful — Domingas Quiala Garcia</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1 class="brand-title">Garcia Beautiful</h1>
+        <p class="owner">Por Domingas Quiala Garcia</p>
+        <p class="tagline">Estúdio de tranças africanas — para tod@s</p>
+      </div>
+
+      <nav class="nav" role="navigation" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <button id="themeToggle" class="btn btn-ghost" aria-pressed="false" title="Alternar tema">🌓</button>
+        <a class="btn btn-ghost" href="https://github.com/domingasgarcia" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/me?trk=p_mwlite_feed-secondary_nav" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-outline" href="mailto:domingasgarcia35@gmail.com">domingasgarcia35@gmail.com</a>
+        <button id="menuToggle" class="btn btn-primary" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <div id="mobileMenu" class="mobile-menu" hidden>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- HERO / SOBRE -->
+    <section id="sobre" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-info">
+          <h2>Garcia Beautiful</h2>
+          <p class="lead">
+            Estúdio especializado em tranças africanas para toda e qualquer pessoa — independente da cor da pele.
+            Técnica, tradição e sofisticação para realçar sua identidade com cuidado profissional.
+          </p>
+
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#galeria">Ver amostras</a>
+            <a class="btn btn-outline" href="#contato">Agendar</a>
+          </div>
+
+          <p class="small-muted">Atendimento por agendamento. Mostre a foto desejada e agende seu horário.</p>
+        </div>
+
+        <!-- Avatar / destaque (foto local: trancas1.jpg) -->
+        <div class="hero-avatar" aria-hidden="true">
+          <div class="avatar-glow">
+            <img src="trancas1.jpg" alt="Exemplo de tranças - Garcia Beautiful" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="services">
+      <div class="container">
+        <h3>Nossos serviços</h3>
+        <p class="services-intro">Box braids, micro braids, tranças estilizadas, manutenção e finalização com acessórios.</p>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <h4>Box braids & micro braids</h4>
+            <p>Tranças finas ou largas — personalizadas por comprimento e densidade.</p>
+          </article>
+
+          <article class="service-card">
+            <h4>Tranças estilizadas</h4>
+            <p>Design frontal, padrões geométricos, miçangas e fios coloridos.</p>
+          </article>
+
+          <article class="service-card">
+            <h4>Manutenção & cuidados</h4>
+            <p>Hidratação, manutenção preventiva e remoção cuidadosa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA (carrossel + grid de fallback) -->
+    <section id="galeria" class="projects">
+      <div class="container">
+        <h3>Galeria — amostras</h3>
+        <p class="projects-intro">Fotos e vídeos reais dos nossos trabalhos. Use o carrossel para navegar ou clique para abrir em destaque.</p>
+
+        <!-- ===== CARROSSEL DE FOTOS (elegante) =====
+             - Autoplay, prev/next, dots
+             - Imagens locais: trancas1.jpg / trancas2.jpg / trancas3.jpg
+        -->
+        <div class="carousel" id="photoCarousel" aria-roledescription="carousel">
+          <button class="carousel-btn prev" aria-label="Anterior">‹</button>
+          <div class="carousel-track-container">
+            <ul class="carousel-track">
+              <li class="carousel-slide"><img src="trancas1.jpg" alt="Tranças exemplo 1" /></li>
+              <li class="carousel-slide"><img src="trancas2.jpg" alt="Tranças exemplo 2" /></li>
+              <li class="carousel-slide"><img src="trancas3.jpg" alt="Tranças exemplo 3" /></li>
+            </ul>
+          </div>
+          <button class="carousel-btn next" aria-label="Próximo">›</button>
+
+          <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Pontos do carrossel"></div>
+        </div>
+
+        <!-- ===== GRID DE CARDS (fallback / complement) ===== -->
+        <div class="project-grid" style="margin-top:1rem;">
+          <!-- Foto cards (com hover dourado e botão Abrir) -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="trancas1.jpg" alt="Tranças com desenho frontal e acabamento cacheado" />
+            </div>
+            <div class="project-body">
+              <h4>Design Frontal Elegante</h4>
+              <p>Linhas limpas e acabamento com cachos leves.</p>
+              <div class="project-actions">
+                <button class="btn btn-sm" data-media-type="img" data-src="trancas1.jpg">Abrir</button>
+                <a class="btn btn-sm btn-ghost" href="#contato">Agendar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="trancas2.jpg" alt="Box braids longas com acessórios" />
+            </div>
+            <div class="project-body">
+              <h4>Box Braids Longas</h4>
+              <p>Tranças finas com caimento e acessórios.</p>
+              <div class="project-actions">
+                <button class="btn btn-sm" data-media-type="img" data-src="trancas2.jpg">Abrir</button>
+                <a class="btn btn-sm btn-ghost" href="#contato">Agendar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="trancas3.jpg" alt="Locs / locs estilizados com textura natural" />
+            </div>
+            <div class="project-body">
+              <h4>Locs Naturais</h4>
+              <p>Textura e definição para um visual autêntico.</p>
+              <div class="project-actions">
+                <button class="btn btn-sm" data-media-type="img" data-src="trancas3.jpg">Abrir</button>
+                <a class="btn btn-sm btn-ghost" href="#contato">Agendar</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Vídeo grid com miniaturas (clique abre modal com player YouTube em destaque) -->
+        <div class="video-grid" aria-label="Vídeos Garcia Beautiful" style="margin-top:1.25rem;">
+          <div class="video-card" data-yt-id="QrrBNq5p1vM" data-vertical="true">
+            <div class="video-thumb" style="background-image:url('https://img.youtube.com/vi/QrrBNq5p1vM/hqdefault.jpg')">
+              <span class="play-overlay">▶</span>
+            </div>
+            <p class="video-caption">Técnica frontal + acabamento impecável</p>
+          </div>
+
+          <div class="video-card" data-yt-id="sCDNzMNjjoc" data-vertical="true">
+            <div class="video-thumb" style="background-image:url('https://img.youtube.com/vi/sCDNzMNjjoc/hqdefault.jpg')">
+              <span class="play-overlay">▶</span>
+            </div>
+            <p class="video-caption">Box braids longas e alinhadas</p>
+          </div>
+
+          <div class="video-card" data-yt-id="yIAojkKyryI" data-vertical="true">
+            <div class="video-thumb" style="background-image:url('https://img.youtube.com/vi/yIAojkKyryI/hqdefault.jpg')">
+              <span class="play-overlay">▶</span>
+            </div>
+            <p class="video-caption">Box braids com acessórios</p>
+          </div>
+
+          <div class="video-card" data-yt-id="WZBQ3G--YeU" data-vertical="true">
+            <div class="video-thumb" style="background-image:url('https://img.youtube.com/vi/WZBQ3G--YeU/hqdefault.jpg')">
+              <span class="play-overlay">▶</span>
+            </div>
+            <p class="video-caption">Tranças estilosas e elegantes</p>
+          </div>
+
+          <div class="video-card" data-yt-id="rQb6y0JeHeE" data-vertical="true">
+            <div class="video-thumb" style="background-image:url('https://img.youtube.com/vi/rQb6y0JeHeE/hqdefault.jpg')">
+              <span class="play-overlay">▶</span>
+            </div>
+            <p class="video-caption">Tranças com volume e definição</p>
+          </div>
+
+          <div class="video-card" data-yt-id="1IIYK8-Sfys" data-vertical="true">
+            <div class="video-thumb" style="background-image:url('https://img.youtube.com/vi/1IIYK8-Sfys/hqdefault.jpg')">
+              <span class="play-overlay">▶</span>
+            </div>
+            <p class="video-caption">Locs naturais e estruturados</p>
+          </div>
+
+          <div class="video-card" data-yt-id="CqV0IvGyaYY" data-vertical="true">
+            <div class="video-thumb" style="background-image:url('https://img.youtube.com/vi/CqV0IvGyaYY/hqdefault.jpg')">
+              <span class="play-overlay">▶</span>
+            </div>
+            <p class="video-caption">Tranças com toque artístico</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contact">
+      <div class="container contact-inner">
+        <div class="contact-info-block">
+          <h3>Contato & Agendamento</h3>
+          <p>Para agendar ou solicitar orçamento, mande um e-mail ou use o formulário abaixo.</p>
+
+          <p><strong>E-mail:</strong> <a href="mailto:domingasgarcia35@gmail.com">domingasgarcia35@gmail.com</a></p>
+          <p><strong>Local:</strong> Atendimento por agendamento (informe endereço se quiser exibir).</p>
+        </div>
+
+        <form class="contact-form" onsubmit="handleContact(event)">
+          <label for="name">Seu nome</label>
+          <input id="name" type="text" placeholder="Seu nome" required />
+
+          <label for="phone">Telefone (opcional)</label>
+          <input id="phone" type="text" placeholder="(xx) xxxxx-xxxx" />
+
+          <label for="message">Mensagem / Pedido</label>
+          <textarea id="message" rows="4" placeholder="Ex.: Quero agendar box braids — data e horário" required></textarea>
+
+          <button class="btn btn-primary" type="submit">Enviar (apenas local)</button>
+          <p class="hint">Este formulário é uma demonstração: ao enviar, a mensagem será copiada para a área de transferência.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL / LIGHTBOX -->
+  <div id="mediaModal" class="media-modal" aria-hidden="true">
+    <div class="media-modal-backdrop" data-close></div>
+    <div class="media-modal-content" role="dialog" aria-modal="true" aria-label="Visualizador de mídia">
+      <button class="modal-close" id="modalClose" aria-label="Fechar">✕</button>
+      <div class="media-wrapper" id="mediaWrapper"><!-- conteúdo injetado via JS --></div>
+    </div>
+  </div>
+
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a class="whatsapp-btn"
+     href="https://wa.me/5547992697911?text=Olá%20Domingas%20✨%20Quero%20agendar%20um%20horário"
+     target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+      <path fill="currentColor" d="M20.52 3.48A11.91 11.91 0 0012 .5 11.9 11.9 0 003.5 12c0 2.1.54 4.16 1.56 5.96L3 21l3.12-.98A11.9 11.9 0 0012 23.5 11.91 11.91 0 0020.52 3.48zM12 21a9 9 0 01-4.48-1.11l-.32-.19L6 20l1.35-1.12-.19-.32A9 9 0 1121 12 9 9 0 0112 21z"/>
+      <path fill="currentColor" d="M17.5 14.5c-.3-.15-1.77-.87-2.05-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.17.2-.34.22-.64.07-.3-.15-1.27-.47-2.42-1.48-.9-.8-1.5-1.77-1.68-2.07-.17-.3-.02-.46.13-.61.13-.12.29-.33.44-.5.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.68-1.64-.93-2.24-.24-.58-.49-.5-.68-.51l-.58-.01c-.2 0-.52.07-.8.37-.28.3-1.08 1.05-1.08 2.56 0 1.5 1.11 2.95 1.26 3.16.15.2 2.18 3.32 5.3 4.66 4.3 1.86 4.3 1.24 5.07 1.16.77-.08 2.5-1.02 2.85-2.01.35-.99.35-1.84.24-2.01-.11-.17-.4-.28-.8-.43z"/>
+    </svg>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> Garcia Beautiful — Domingas Quiala Garcia</small>
+      <div class="footer-links">
+        <a href="https://github.com/domingasgarcia" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/me?trk=p_mwlite_feed-secondary_nav" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:domingasgarcia35@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
+
+
